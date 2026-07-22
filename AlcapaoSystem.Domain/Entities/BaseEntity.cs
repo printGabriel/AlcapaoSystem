@@ -1,0 +1,12 @@
+﻿namespace AlcapaoSystem.Domain.Entities
+{
+    public abstract class BaseEntity
+    {
+        public int Id { get; set; }
+        public bool IsActive { get; set; } = true;
+        public DateTime CreatedDate { get; set; } = DateTime.Now;
+        public int? CreatedByUserId { get; set; } 
+        public DateTime? UpdatedDate { get; set; }
+        public int? UpdatedByUserId { get; set; }
+    }
+}

@@ -1,0 +1,6 @@
+@AlcapaoSystem.Api_HostAddress = http://localhost:5294
+
+GET {{AlcapaoSystem.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="AlcapaoSystem.Api/AlcapaoSystem.Api.csproj" />
+  <Project Path="AlcapaoSystem.Application/AlcapaoSystem.Application.csproj" />
+  <Project Path="AlcapaoSystem.Domain/AlcapaoSystem.Domain.csproj" />
+  <Project Path="AlcapaoSystem.Infrastructure/AlcapaoSystem.Infrastructure.csproj" />
+</Solution>
