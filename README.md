@@ -93,7 +93,7 @@ O sistema utiliza autenticação baseada em JWT (JSON Web Token)
 - Swagger Authentication.
 
 
-####### Roadmap
+###### Roadmap
 
 	Próximas funcionalidades:
 	
@@ -109,7 +109,7 @@ O sistema utiliza autenticação baseada em JWT (JSON Web Token)
 	- Notificações.
 
 
-######## Como executar
+###### Como executar
 
 1. Clone o repositório
 
@@ -127,6 +127,6 @@ O sistema utiliza autenticação baseada em JWT (JSON Web Token)
 5. Acesso o Swagger.
 
 
-######## Objetivo
+###### Objetivo
 
 Este projeto está sendo desenvolvido com foco em aprendizado e aplicação de boas práticas de arquitetura de software, simulando um ambiente profissional de desenvolvimento.
