@@ -15,6 +15,8 @@ public static class ServiceConfiguration
         services.AddScoped<ITokenService, TokenService>();
 
         services.AddScoped<IPasswordService, PasswordService>();
+        
+        services.AddScoped<IGameService, GameService>();
 
         services.AddScoped<DatabaseInitializer>();
 

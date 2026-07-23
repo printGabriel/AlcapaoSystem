@@ -2,7 +2,6 @@
 using AlcapaoSystem.Application.Exceptions;
 using AlcapaoSystem.Application.Interfaces.Repositories;
 using AlcapaoSystem.Application.Interfaces.Services;
-using System.Security.Authentication;
 
 namespace AlcapaoSystem.Application.Services
 {

@@ -15,6 +15,7 @@ namespace AlcapaoSystem.Infrastructure.Seed
         private const string AdminEmail = "admin@alcapao.com";
         private const string AdminPassword = "Admin123";
         private const string AdminDepartmentName = "Administration";
+
         public DatabaseInitializer(AlcapaoSystemDbContext context, IPasswordService passwordService)
         {
             _context = context;
@@ -52,7 +53,7 @@ namespace AlcapaoSystem.Infrastructure.Seed
             {
                 Name = AdminName,
                 Email = AdminEmail,
-                PasswordHash = _passwordService.HashPassword(null!, AdminPassword),
+                PasswordHash = _passwordService.HashPassword(AdminPassword),
                 CPF = "00000000000",
                 BirthDay = DateTime.Now,
                 Gender = Gender.Male,

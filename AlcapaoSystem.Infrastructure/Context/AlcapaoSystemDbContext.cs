@@ -51,5 +51,10 @@ namespace AlcapaoSystem.Infrastructure.Context
 
             base.OnModelCreating(modelBuilder);
         }
+
+        internal async Task RemoveAsync(Game game)
+        {
+            throw new NotImplementedException();
+        }
     }
 }

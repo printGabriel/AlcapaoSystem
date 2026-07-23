@@ -1,6 +1,4 @@
-﻿using AlcapaoSystem.Domain.Entities;
-
-namespace AlcapaoSystem.Application.Interfaces.Services
+﻿namespace AlcapaoSystem.Application.Interfaces.Services
 {
     public interface IPasswordService
     {
